@@ -8,10 +8,13 @@ version = "0.1.0"
 description = "Pipeline for generating CTAO low state blazar newsletters"
 requires-python = ">=3.12"
 dependencies = [
+    "requests",
     "numpy",
-    "pandas",
+    "pandas<3.0.0",
     "astropy",
     "fink-utils",
+    "pyspark",
+    "pyarrow"
 ]
 
 [tool.setuptools.packages.find]
