@@ -1,4 +1,4 @@
 .static
 .archives
 src/newsletter.egg-info
-*/__pycache__
+*__pycache__*
