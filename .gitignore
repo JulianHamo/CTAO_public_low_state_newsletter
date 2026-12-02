@@ -1,4 +1,6 @@
 .static
 .archives
-src/newsletter.egg-info
-*__pycache__*
+*.egg-info
+*__pycache__/
+.venv/
+*.py[cod]
