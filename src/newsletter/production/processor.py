@@ -63,7 +63,7 @@ def main():
     paths = load_static_paths(Path(os.environ.get("STATIC")) / "config/paths.json")
     params = load_static(Path(os.environ.get("STATIC")) / "config/params.json")
 
-    setup_logging(level=params.VERBOSE)
+    setup_logging(level=params.VERBOSE, log_file=paths.ARCHIVE_PATH / "cron.log")
 
     logger.info("-- Monthly Newsletter Run --")
     start_time = datetime.datetime.now()
