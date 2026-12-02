@@ -1,6 +1,7 @@
 # Low-State Alert Newsletter Pipeline
 
-This repository contains the Python pipeline used to produce the low-state alert newsletter for blazars.
+This repository contains the Python pipeline that is used to produce the low-state alert newsletter for blazars.
+The newsletter is then sent to a given list of recipients.
 
 ## Installation
 
